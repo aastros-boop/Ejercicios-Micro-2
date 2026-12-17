@@ -1,6 +1,6 @@
 # Taller L · Parte A (Punto 6): choques en el EGC de 4 sectores
 # Usa una COPIA del modelo (modelo_egc_copia.py = semana13_egc/02_modelo_egc.py sin las 5 líneas
-# finales que guardan CSV en datos/). No modifica nada del repositorio.
+# finales que guardan CSV en datos/). 
 # Cada choque parte SIEMPRE del base (no se acumulan).
 
 from __future__ import annotations
