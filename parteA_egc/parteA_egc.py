@@ -2,6 +2,7 @@
 # Usa una COPIA del modelo (modelo_egc_copia.py = semana13_egc/02_modelo_egc.py sin las 5 líneas
 # finales que guardan CSV en datos/). No modifica nada del repositorio.
 # Cada choque parte SIEMPRE del base (no se acumulan).
+
 from __future__ import annotations
 
 import contextlib
