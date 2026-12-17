@@ -267,25 +267,3 @@ for caida in [0.15, 0.30, 0.45, 0.60]:
                                       "bienestar": r.iloc[4]}
 sens = pd.DataFrame(filas).T.round(1)
 print(sens)
-
-# %% [markdown]
-# ## 6. Otros experimentos que el código ya permite (ideas para el examen)
-#
-# | Choque | Cómo escribirlo |
-# |---|---|
-# | Bonanza de un bien agrícola (p. ej., café) | `escenario(pw={"AGRO": 1.3})` (mejor: separe CAFE en el paso 1) |
-# | Sequía / El Niño en el agro | `escenario(A={"AGRO": base["A"]["AGRO"] * 0.95})` |
-# | Impuesto al consumo de un bien | `escenario(tc={"IND": base["tc"]["IND"] + 0.10})` |
-# | Arancel o encarecimiento de importaciones | `escenario(pw={"IMP": 1.10})` |
-# | Menos financiamiento externo | `escenario(F=base["F"] * 0.5)` |
-# | Salario mínimo por encima del de equilibrio | `resolver(base, salario_fijo=1.10)` (aparece desempleo) |
-
-# %% Ejemplos rápidos
-for nombre, p_, w_fijo in [
-    ("Sequía: -5% productividad AGRO", escenario(A={"AGRO": base["A"]["AGRO"] * 0.95}), None),
-    ("Salario real 10% por encima del equilibrio", base, 1.10),
-]:
-    eq = resolver(p_, salario_fijo=w_fijo)
-    print("\n" + nombre)
-    print(resumen(eq).to_string())
-
