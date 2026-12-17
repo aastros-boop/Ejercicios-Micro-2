@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# Al correr los scripts se generan tablas intermedias; no se suben.
+*.csv
+!parteA_egc/A1_resultado_base.csv
+*.txt

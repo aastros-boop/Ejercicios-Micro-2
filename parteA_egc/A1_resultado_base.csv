@@ -1,0 +1,30 @@
+﻿,base
+"tasa de cambio real e (= e·P*/IPC, P*=IPC=1)",1.0
+precio relativo SERV / transables (P_SERV/e),1.0
+salario real w/IPC,1.0
+bienestar: gasto interno real Y/IPC,861506.9999999999
+PIB real (valor agregado a precios base),709059.0
+producción real AGRO (valor agregado),48584.00000000002
+producción real MIN (valor agregado),46890.99999999999
+producción real IND (valor agregado),96582.00000000006
+producción real SERV (valor agregado),517001.9999999999
+producción bruta AGRO (X),77693.00000000006
+producción bruta MIN (X),83746.00000000001
+producción bruta IND (X),318038.00000000023
+producción bruta SERV (X),961465.0
+empleo AGRO,26531.000940737176
+empleo MIN,9751.916290581663
+empleo IND,37402.10215542135
+empleo SERV,276168.1988390978
+"capital AGRO (cantidad, Kbar)",22052.99905926285
+"capital MIN (cantidad, Kbar)",37139.08370941834
+"capital IND (cantidad, Kbar)",59179.89784457871
+"capital SERV (cantidad, Kbar)",240833.801160902
+renta real del capital AGRO (rK/IPC),22052.999059262867
+renta real del capital MIN (rK/IPC),37139.083709418344
+renta real del capital IND (rK/IPC),59179.89784457874
+renta real del capital SERV (rK/IPC),240833.80116090193
+precio del valor agregado AGRO (PVA),1.0000000000000004
+precio del valor agregado MIN (PVA),1.0000000000000002
+precio del valor agregado IND (PVA),1.0000000000000002
+precio del valor agregado SERV (PVA),0.9999999999999998
